@@ -33,7 +33,54 @@
 - При повторном запуске сертификаты не перевыпускаются.
 
 ## Установка и запуск:
-- ```git clone https://github.com/dzen25/hiseria2_server_instal&&cd hiseria2_server_instal&&sudo bash histeria2_server_install.sh```
+```
+git clone https://github.com/dzen25/hiseria2_server_instal&&cd hiseria2_server_instal&&sudo bash histeria2_server_install.sh
+```
+
+
+
+## Masquerade (опционально)
+
+При установке можно выбрать:
+
+- Без masquerade
+
+- С masquerade (proxy mode) - указать сайт для маскировки:
+Пример:
+```
+https://m.vk.com
+https://www.apple.com
+https://www.microsoft.com
+```
+
+
+## После установки
+### Управление выполняется через менеджер:
+
+- Показать ссылку клиента:
+ ```
+ hysteria2-manager link
+ ```
+
+- Показать QR-код:
+ ```
+ hysteria2-manager qr
+ ```
+
+- Удалить сервер:
+```
+  hysteria2-manager uninstall
+  ```
+### При удалении, скрипт:
+
+- Останавливает службу
+  
+- Убирает её из автозагрузки
+  
+- Удаляет Hysteria
+  
+- Оставляет TLS-сертификаты (чтобы при повторной установке не перевыпускать их)
+
 
 ## Пример конфигурации
 ```
@@ -55,40 +102,6 @@ masquerade:
 ```
 ### Важно: в proxy.url обязательно указывать http:// или https://.
 
-## Masquerade (опционально)
-
-При установке можно выбрать:
-
-- Без masquerade
-
-- С masquerade (proxy mode) - указать сайт для маскировки:
-Пример:
-```
-https://m.vk.com
-https://www.apple.com
-https://www.microsoft.com
-```
-
-
-## После установки
-### Управление выполняется через менеджер:
-
-- Показать ссылку клиента: ```hysteria2-manager link```
-
-- Показать QR-код: ```hysteria2-manager qr```
-
-- Удалить сервер: ```hysteria2-manager uninstall```
-
-
-### При удалении, скрипт:
-
-- Останавливает службу
-  
-- Убирает её из автозагрузки
-  
-- Удаляет Hysteria
-  
-- Оставляет TLS-сертификаты (чтобы при повторной установке не перевыпускать их)
 
 
 
