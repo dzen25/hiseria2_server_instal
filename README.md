@@ -32,7 +32,10 @@
 - Генерирует QR-код
 - При повторном запуске сертификаты не перевыпускаются.
 
-Пример конфигурации
+## Установка и запуск:
+- ```git clone https://github.com/dzen25/hiseria2_server_instal&&cd hiseria2_server_instal&&sudo bash histeria2_server_install.sh```
+
+## Пример конфигурации
 ```
 listen: :443
 
