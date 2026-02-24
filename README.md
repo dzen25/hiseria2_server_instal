@@ -147,4 +147,4 @@ masquerade:
 - Регулярно обновляйте систему
 
 ##  Официальный сайт:
-```https://v2.hysteria.network/```
+https://v2.hysteria.network/
