@@ -37,7 +37,7 @@
 git clone https://github.com/dzen25/hiseria2_server_instal&&cd hiseria2_server_instal&&sudo bash histeria2_server_install.sh
 ```
 
-
+#### Используйте флаг ```-f``` для пропуска проверки определенной версии системы
 
 ## Masquerade (опционально)
 
